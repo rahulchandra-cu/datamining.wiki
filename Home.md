@@ -21,8 +21,8 @@ Important Metrics
 
 What is Data Mining ?
 * Knowledge discovery from Data 
-> Extraction of interesting patterns or knowledge from huge amounts of data 
-> Interesting: valid, previously unknown, potentially useful, ultimately understandable by human 
+1. > Extraction of interesting patterns or knowledge from huge amounts of data 
+1. > Interesting: valid, previously unknown, potentially useful, ultimately understandable by human 
 
 **# Four Views**
 * Data 
