@@ -39,7 +39,7 @@ What is Data Mining ?
 1. > Descriptive, predictive, prescriptive 
 
 * Technique View
-1. > Frequent pattern analysis
+1. > Frequent pattern analysis - Frequent itemset, sequence, structure , Association Rules,  Correlation Analysis 
 1. > Classification, prediction 
 1. > Clustering 
 1. > Anomaly detection 
