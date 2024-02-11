@@ -1,6 +1,8 @@
 Welcome to the data mining wiki!
 
 # Data Mining Pipeline 
+
+
 ## Week1 Notes
 
 **Important Metrics**
@@ -12,6 +14,8 @@ Welcome to the data mining wiki!
 * Application  Design and Interdisciplinary Collaboration with Application Domain Expert
 * Full Stack Data Analytics
  
+
+***
 
 ### Data Mining: Four Views 
 
@@ -64,7 +68,7 @@ Data - Technique - Knowledge - Application
      * Data Warehouse  vs operational data 
      * Data cube & OLAP - multi-dimensional data management
      * Data Warehouse architecture 
-1. **Data Modeling**
+. **Data Modeling**
      * Frequent pattern analysis    
      * Classification, prediction 
      * Clustering 
@@ -77,7 +81,13 @@ Data - Technique - Knowledge - Application
       * False positive/negative rate 
       * Efficiency, latency.
      * Model Selection 
-   
+
+***
+
+### Data Mining In the Real World 
+1. Integrated Views - Data, application, knowledge, technique 
+1. Data Mining Pipeline - Data understanding, preprocessing, warehousing, modeling, evaluation.
+1. Analytical reasoning.
 
         
       
