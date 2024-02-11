@@ -39,11 +39,33 @@ What is Data Mining ?
 1. > Descriptive, predictive, prescriptive 
 
 * Technique View
-1. > Frequent pattern analysis - Frequent itemset, sequence, structure , Association Rules,  Correlation Analysis 
-1. > Classification, prediction 
-1. > Clustering 
-1. > Anomaly detection 
-1. > Trend and evolution analysis
+1. **Frequent pattern analysis** - Frequent itemset, sequence, structure , Association Rules (Relation),  Correlation Analysis 
+1.** Classification** - (Pre-Defined classes, Need training data, Build Model to distinguish classes) 
+1.  **Prediction ** - Numerical prediction - weather, stock price, traffic 
+1. **Clustering ** - No predefined classes,  Inter-cluster similarity,  Intra-cluster similarity.
+1. **Anomaly detection ** - Differ from the "norm" .  (error, noise, fraud,  extreme events)
+1. **Trend and evolution analysis** - Change over time - Overall Trend,  Periodical Patterns, Anomalies.  (Google Trend)
+
+
+
+***
+
+***
+
+### Data Mining Pipeline 
+
+Data - Technique - Knowledge - Application 
+
+**Data Understanding  <-> Data Preprocessing <-> Data warehousing <->  Data Modeling <-> Pattern evaluation **
+
+1. **Data Understanding**  -  Type of Data | What to they look like |  Statistics & visualization | Similarity vs Dissimilarity | General patterns vs anomalies
+1. **Data Preprocessing**
+
+ 
+
+
+
+
 
 
 
