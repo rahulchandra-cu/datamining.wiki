@@ -21,8 +21,8 @@ Important Metrics
 
 What is Data Mining ?
 * Knowledge discovery from Data 
-1. > Extraction of interesting patterns or knowledge from huge amounts of data 
-1. > Interesting: valid, previously unknown, potentially useful, ultimately understandable by human 
+> 1. Extraction of interesting patterns or knowledge from huge amounts of data 
+> 1. Interesting: valid, previously unknown, potentially useful, ultimately understandable by human 
 
 **# Four Views**
 * Data 
@@ -41,15 +41,15 @@ What is Data Mining ?
 * Technique View
 > 1. **Frequent pattern analysis** - Frequent itemset, sequence, structure , Association Rules (Relation),  Correlation Analysis 
 > 1. **Classification** - (Pre-Defined classes, Need training data, Build Model to distinguish classes) 
-> 1. **Prediction ** - Numerical prediction - weather, stock price, traffic 
-> 1. **Clustering ** - No predefined classes,  Inter-cluster similarity,  Intra-cluster similarity.
-> 1. **Anomaly detection ** - Differ from the "norm" .  (error, noise, fraud,  extreme events)
+> 1. **Prediction** - Numerical prediction - weather, stock price, traffic 
+> 1. **Clustering** - No predefined classes,  Inter-cluster similarity,  Intra-cluster similarity.
+> 1. **Anomaly detection** - Differ from the "norm" .  (error, noise, fraud,  extreme events)
 > 1. **Trend and evolution analysis** - Change over time - Overall Trend,  Periodical Patterns, Anomalies.  (Google Trend)
 
 
 ***
 
-### Data Mining Pipeline 
+#### Data Mining Pipeline 
 
 Data - Technique - Knowledge - Application 
 
