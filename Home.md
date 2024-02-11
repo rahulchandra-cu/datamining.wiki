@@ -89,8 +89,37 @@ Data - Technique - Knowledge - Application
 1. Data Mining Pipeline - Data understanding, preprocessing, warehousing, modeling, evaluation.
 1. Analytical reasoning.
 
+
+***
         
-      
+     
+### **Major Issues, Ethics, Resources**
+1. Major issues 
+  * Diverse data  -> diverse knowledge 
+  * Data quality issues 
+  * Supervised vs unsupervised learning
+  * Performance evaluation 
+  * Effectiveness vs. efficiency 
+  * Incremental, interactive mining 
+  * Integration of domain knowledge 
+  * Visual analytics
+  * Privacy-preserving mining
+1. Ethics 
+  * Data ownership
+  * Privacy, anonymity
+  * Data and model validity 
+  * Data and model bias (algorithmic fairness)
+  * Interpretation,  application,  societal consequences
+1. Data Mining Resources
+  * ACM SICGKDD:  https:://www.kdd.org/
+ 
+  
+  
+
+
+
+
+   
 
  
  
