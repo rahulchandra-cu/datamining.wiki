@@ -32,18 +32,18 @@ What is Data Mining ?
  
 ### Knowledge View and Technique View 
 * Knowledge View 
-> Frequent pattern, association, correlation 
-> Categorization 
-> Anomaly, outliers 
-> Changes over time 
-> Descriptive, predictive, prescriptive 
+1. > Frequent pattern, association, correlation 
+1. > Categorization 
+1. > Anomaly, outliers 
+1. > Changes over time 
+1. > Descriptive, predictive, prescriptive 
 
-* Technique 
-> Frequent pattern analysis
-> Classification, prediction 
-> Clustering 
-> Anomaly detection 
-> Trend and evolution analysis
+* Technique View
+1. > Frequent pattern analysis
+1. > Classification, prediction 
+1. > Clustering 
+1. > Anomaly detection 
+1. > Trend and evolution analysis
 
 
 
