@@ -3,7 +3,7 @@ Welcome to the data mining wiki!
 # Data Mining Pipeline 
 ## Week1 Notes
 
-Important Metrics
+**Important Metrics**
 1. Efficiency - Low latency 
 1. Effectiveness   - Quality of Data Model 
 
@@ -24,13 +24,13 @@ What is Data Mining ?
 > 1. Extraction of interesting patterns or knowledge from huge amounts of data 
 > 1. Interesting: valid, previously unknown, potentially useful, ultimately understandable by human 
 
-**# Four Views**
-* Data 
-* Application
-* Knowledge 
-* Technique 
+**Four Views**
+> *  Data  
+> *  Application 
+> *  Knowledge  
+> *  Technique 
  
-### Knowledge View and Technique View 
+
 * Knowledge View 
 > 1. Frequent pattern, association, correlation 
 > 1. Categorization 
@@ -49,7 +49,7 @@ What is Data Mining ?
 
 ***
 
-#### Data Mining Pipeline 
+### Data Mining Pipeline 
 
 Data - Technique - Knowledge - Application 
 
@@ -57,7 +57,32 @@ Data - Technique - Knowledge - Application
 
 1. **Data Understanding**  -  Type of Data | What to they look like |  Statistics & visualization | Similarity vs Dissimilarity | General patterns vs anomalies
 1. **Data Preprocessing**
+    * Potential issues with Data (missing data, errors, inconsistency)
+    * Preparing Data - Data Cleaning, integration, transformation, reduction.  
+    * No good data - No Good Data mining.
+1. **Data Warehouse** 
+     * Data Warehouse  vs operational data 
+     * Data cube & OLAP - multi-dimensional data management
+     * Data Warehouse architecture 
+1. **Data Modeling**
+     * Frequent pattern analysis    
+     * Classification, prediction 
+     * Clustering 
+     * Anomaly detection
+     * Trend and evolution Analysis 
+1. **Pattern Evaluation**
+    * Finding interesting patterns from data 
+    * Evaluation metrics 
+      * Accuracy, error rates 
+      * False positive/negative rate 
+      * Efficiency, latency.
+     * Model Selection 
+   
 
+        
+      
+
+ 
  
 
 
