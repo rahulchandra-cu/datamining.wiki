@@ -41,6 +41,7 @@
 * Positive Skew -  Mode > Median > Mean
 * Symmetrical Distribution - Mean = Median = Mode 
 * Negative Skew - Mode < Median < Mean
+
 [Skewness & Central Tendency](https://online.stat.psu.edu/stat200/lesson/2/2.2/2.2.4/2.2.4.1)
 
 
