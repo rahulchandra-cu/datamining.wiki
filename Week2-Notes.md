@@ -75,6 +75,25 @@
   * compare two attribute 
 * Scatter Plot 
 
+### Data Understanding 
+
+##### Object similarity/Dissimilarity
+* Object Matrix 
+ * n object x p attributes 
+
+* Dissimilarity Matrix
+ * n objects x n objects 
+
+###### Nominal Attributes 
+Similarity 
+* s = 1 if x == y, otherwise s = 0.
+Dissimilarity 
+* d = 1 if x <> y, otherwise d = 0.
+Customized : color : white is similar to sliver than red. 
+
+###### Binary Attributes (Y or N)
+
+
 
 
 
