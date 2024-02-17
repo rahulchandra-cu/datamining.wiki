@@ -22,7 +22,72 @@
   * Continuous 
   * Interval-scale or ratio-scaled (true zero)
  
-https://www.scribbr.com/statistics/ratio-data/#:~:text=A%20ratio%20scale%20is%20a,the%20variable%20you%20are%20measuring.
+[Ratio-scaled from www.scribbr.com](https://www.scribbr.com/statistics/ratio-data/#:~:text=A%20ratio%20scale%20is%20a,the%20variable%20you%20are%20measuring.)
+
+### Data Statistics 
+* Number of Objects, Number of attributes 
+* Distribution of each attribute's values 
+  * Categorical: % of each value 
+  * Numeric: central tendency, dispersion 
+* Comparison across attributes and dataset
+
+#### Central Tendency 
+* Mean - Average 
+* Median  - Sort and take middle
+* Mode  - Most Frequent value 
+* Midrange - (Max - Min)/2
+
+##### Central tendency relation
+* Positive Skew -  Mode > Median > Mean
+* Symmetrical Distribution - Mean = Median = Mode 
+* Negative Skew - Mode < Median < Mean
+[Skewness & Central Tendency](https://online.stat.psu.edu/stat200/lesson/2/2.2/2.2.4/2.2.4.1)
+
+
+#### Dispersion 
+* How much a distribution is stretched or squeezed 
+ * Range : max - min 
+ * Quartiles: Q1 (25%), Q3 (75%)
+ * IQR (interquartile range): Q3 - Q1 
+ * Variance 
+ * Standard deviation 
+
+### Data Visualization 
+* Exploration vs explanation.
+* Automation, interaction, efficiency & effectiveness
+
+#### Type of Viz.
+* Box
+ * Q1,Q2, Q3 , IQR 
+ * Whiskers 
+   * Min, Max
+   * 1.5 x IQR 
+ * Outliers 
+* Histogram 
+ * Bars of different height 
+ * X: Sub-range (bin grouping)
+ * Y: frequency (bar height)
+* Quantile Plot 
+  * X: percent
+  * Y: quantile 
+* Quantile-Quantile (Q-Q) plot 
+  * compare two attribute 
+* Scatter Plot 
+
+
+
+
+
+
+
+
+  
+
+ 
+
+
+
+
 
 
 
